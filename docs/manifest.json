@@ -1,0 +1,35 @@
+{
+  "sections": [
+    {
+      "id": "getting-started",
+      "title": "Getting Started",
+      "icon": "sparkles",
+      "files": [
+        "getting-started/welcome.md",
+        "getting-started/installation.md",
+        "getting-started/first-steps.md"
+      ]
+    },
+    {
+      "id": "modules",
+      "title": "Modules",
+      "icon": "book",
+      "files": [
+        "modules/configuration.md",
+        "modules/economy.md",
+        "modules/shop.md",
+        "modules/auctionhouse.md",
+        "modules/menu.md",
+        "modules/permissions.md",
+        "modules/ranks.md",
+        "modules/placeholders.md",
+        "modules/chat_formatting.md",
+        "modules/scoreboard.md",
+        "modules/tablist.md",
+        "modules/kits.md",
+        "modules/homes_warps.md",
+        "modules/rtp.md"  
+      ]
+    }
+  ]
+}
